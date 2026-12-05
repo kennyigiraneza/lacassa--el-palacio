@@ -4,58 +4,169 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover Lacassa Resort and El Palacio in Burundi.">
 <title>Lacassa Resort & El Palacio | Burundi</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#101817;color:white}
-header{padding:25px 7%;display:flex;justify-content:space-between;align-items:center;background:#14231f}
-.logo{font-size:23px;font-weight:bold;color:#d6b66b}
-nav a{color:white;text-decoration:none;margin-left:15px}
-.hero{min-height:75vh;background:linear-gradient(#0008,#0009),url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1600') center/cover;display:flex;align-items:center;padding:8%}
-.hero h1{font-size:clamp(38px,7vw,70px);max-width:700px}
-.hero p{margin:20px 0;font-size:18px}
-.btn{display:inline-block;background:#c9a65b;color:#111;padding:14px 25px;text-decoration:none;font-weight:bold}
-section{padding:65px 8%;text-align:center}
-h2{font-size:35px;color:#d6b66b;margin-bottom:20px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:25px;margin-top:35px}
-.card{background:#1c2a25;padding:15px;border-radius:10px}
-.card img{width:100%;height:190px;object-fit:cover;border-radius:7px}
-.card h3{margin:15px;color:#d6b66b}
-footer{background:#080e0c;text-align:center;padding:30px;color:#ccc}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,sans-serif;background:#101713;color:white}
+header{padding:22px 7%;display:flex;align-items:center;justify-content:space-between;background:#101713;position:sticky;top:0;z-index:100;border-bottom:1px solid #344238}
+.logo{font-family:'Playfair Display',serif;font-size:22px;color:#d6b66b}
+nav{display:flex;gap:22px}
+nav a{color:white;text-decoration:none;font-size:11px;letter-spacing:1px}
+nav a:hover{color:#d6b66b}
+.hero{min-height:85vh;background:linear-gradient(#0007,#0009),url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;padding:8%}
+.hero-content{max-width:750px}
+.hero small{color:#e2c47c;letter-spacing:5px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(45px,7vw,85px);margin:22px 0;line-height:1.1}
+.hero p{font-size:15px;line-height:2;color:#eee;max-width:570px}
+.btn{display:inline-block;margin-top:30px;padding:16px 30px;background:#c9a65b;color:#111;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:2px}
+section{padding:85px 8%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title small{color:#d6b66b;letter-spacing:4px}
+.section-title h2{font-family:'Playfair Display',serif;font-size:40px;margin-top:15px}
+.intro{text-align:center;max-width:850px;margin:auto;line-height:2;color:#c5c9c4}
+.properties{display:grid;grid-template-columns:repeat(2,1fr);gap:30px}
+.property{background:#1b2821;overflow:hidden}
+.property img{width:100%;height:320px;object-fit:cover}
+.property-content{padding:30px}
+.property h3{font-family:'Playfair Display',serif;font-size:29px;color:#e1c47d}
+.property p{color:#c6ccc7;line-height:1.9;margin-top:15px;font-size:14px}
+.property a{color:#e1c47d;display:inline-block;margin-top:20px;text-decoration:none}
+.services{background:#18231c}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.card{background:#253229;padding-bottom:25px}
+.card img{width:100%;height:220px;object-fit:cover}
+.card h3{font-family:'Playfair Display',serif;font-size:23px;margin:22px}
+.card p{margin:0 22px;color:#c5cbc6;line-height:1.8;font-size:13px}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.gallery img{width:100%;height:250px;object-fit:cover}
+.contact{background:#1b2821;text-align:center}
+.contact p{color:#d0d4d0;line-height:2;margin-top:15px}
+footer{background:#090e0b;text-align:center;padding:35px 15px;color:#aeb5ae;font-size:12px}
+footer span{color:#d6b66b}
+@media(max-width:750px){
+header{padding:18px 5%;flex-wrap:wrap;gap:15px}
+nav{width:100%;gap:15px;overflow-x:auto;padding-bottom:5px}
+nav a{font-size:10px;white-space:nowrap}
+.hero{min-height:75vh;padding:8% 6%}
+section{padding:65px 6%}
+.properties,.cards{grid-template-columns:1fr}
+.gallery{grid-template-columns:repeat(2,1fr)}
+.gallery img{height:170px}
+.section-title h2{font-size:32px}
+.property img{height:240px}
+}
 </style>
 </head>
 <body>
 <header>
 <div class="logo">LACASSA & EL PALACIO</div>
-<nav><a href="#home">Home</a><a href="#places">Our Places</a><a href="#contact">Contact</a></nav>
+<nav>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#properties">PROPERTIES</a>
+<a href="#services">SERVICES</a>
+<a href="#gallery">GALLERY</a>
+<a href="#contact">CONTACT</a>
+</nav>
 </header>
+
 <div class="hero" id="home">
-<div>
-<h1>Discover Luxury in Burundi</h1>
-<p>Experience comfort, hospitality and unforgettable moments.</p>
-<a class="btn" href="#places">Explore Our Places</a>
+<div class="hero-content">
+<small>WELCOME TO BURUNDI</small>
+<h1>Experience Luxury. Discover Burundi.</h1>
+<p>Discover exceptional hospitality, beautiful surroundings and unforgettable experiences at Lacassa Resort and El Palacio.</p>
+<a class="btn" href="#properties">DISCOVER OUR PROPERTIES</a>
 </div>
 </div>
-<section id="places">
-<h2>Our Destinations</h2>
-<p>Discover our two unique hospitality destinations in Burundi.</p>
+
+<section id="about">
+<div class="section-title">
+<small>OUR STORY</small>
+<h2>A Destination Beyond Expectations</h2>
+</div>
+<p class="intro">Welcome to Lacassa Resort and El Palacio, two hospitality destinations in Burundi. Our vision is to offer memorable stays, welcoming service, delicious dining and relaxing experiences for every guest.</p>
+</section>
+
+<section id="properties">
+<div class="section-title">
+<small>OUR DESTINATIONS</small>
+<h2>Discover Our Properties</h2>
+</div>
+<div class="properties">
+<div class="property">
+<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85" alt="Luxury resort">
+<div class="property-content">
+<h3>Lacassa Resort</h3>
+<p>Discover a welcoming resort experience in Muyinga, Burundi. Enjoy comfortable accommodation, dining and relaxing surroundings.</p>
+<a href="#contact">DISCOVER MORE →</a>
+</div>
+</div>
+<div class="property">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="Elegant restaurant">
+<div class="property-content">
+<h3>El Palacio</h3>
+<p>Experience a beautiful hospitality destination in Kobero, Burundi, with welcoming spaces and memorable dining experiences.</p>
+<a href="#contact">DISCOVER MORE →</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="services" id="services">
+<div class="section-title">
+<small>WHAT WE OFFER</small>
+<h2>Our Experiences</h2>
+</div>
 <div class="cards">
 <div class="card">
-<img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800">
-<h3>Lacassa Resort</h3>
-<p>Relax, enjoy delicious food and experience our hospitality.</p>
+<img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85" alt="Hotel bedroom">
+<h3>Accommodation</h3>
+<p>Relax in comfortable spaces designed for a pleasant and memorable stay.</p>
 </div>
 <div class="card">
-<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800">
-<h3>El Palacio</h3>
-<p>Enjoy comfort, quality service and memorable experiences.</p>
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=85" alt="Restaurant dining">
+<h3>Restaurant & Dining</h3>
+<p>Enjoy delicious meals and a welcoming atmosphere with family and friends.</p>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=900&q=85" alt="Swimming pool">
+<h3>Swimming Pool</h3>
+<p>Enjoy relaxing moments and refreshing experiences around the pool.</p>
 </div>
 </div>
 </section>
-<section id="contact">
-<h2>Contact Us</h2>
-<p>We look forward to welcoming you in Burundi.</p>
+
+<section id="gallery">
+<div class="section-title">
+<small>OUR GALLERY</small>
+<h2>Explore Our World</h2>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=700&q=80" alt="Resort">
+<img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=700&q=80" alt="Hotel">
+<img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Luxury hotel">
+<img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=700&q=80" alt="Pool">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=80" alt="Dining">
+<img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=80" alt="Nature">
+</div>
 </section>
-<footer>© 2026 Lacassa Resort & El Palacio. All rights reserved.</footer>
+
+<section class="contact" id="contact">
+<div class="section-title">
+<small>GET IN TOUCH</small>
+<h2>Plan Your Experience</h2>
+</div>
+<p>We look forward to welcoming you to Lacassa Resort and El Palacio.</p>
+<p>For reservations and enquiries, please contact our properties directly.</p>
+<a class="btn" href="mailto:info@lacassaresort.com">SEND AN ENQUIRY</a>
+</section>
+
+<footer>
+<p>© 2026 <span>Lacassa Resort & El Palacio</span>. All Rights Reserved.</p>
+<p>Discover Burundi. Experience Hospitality.</p>
+</footer>
 </body>
 </html>
