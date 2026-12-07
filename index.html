@@ -198,7 +198,7 @@ function sendBooking(e) {
     return;
   }
   const message = `Hello Burundi Hotels! I would like to book:\nHotel: ${hotel}\nCheck-in: ${checkin}\nCheck-out: ${checkout}\nGuests: ${guests}`;
-  window.location.href = 'intent://send?phone=254791413755&text=' + encodeURIComponent(message) + '#Intent;scheme=whatsapp;package=com.whatsapp.w4b;end';
+window.location.href = 'intent://send?phone=254791413755&text=' + encodeURIComponent(message) + '#Intent;scheme=whatsapp;package=com.whatsapp;end';
 }
 </script>
 
