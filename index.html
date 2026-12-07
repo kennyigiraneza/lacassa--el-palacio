@@ -168,5 +168,39 @@ section{padding:65px 6%}
 <p>Discover Burundi. Experience Hospitality.</p>
 </footer>
 
+<section id="booking" style="padding:60px 7%;background:#101817;color:white;text-align:center">
+  <h2 style="color:#d6b66b;margin-bottom:15px">Book Your Stay</h2>
+  <p style="margin-bottom:25px">Choose your hotel and send us your booking request on WhatsApp.</p>
+  <form onsubmit="sendBooking(event)" style="max-width:500px;margin:auto;display:grid;gap:15px">
+    <select id="hotel" required style="padding:14px">
+      <option value="">Choose a hotel</option>
+      <option>Lacassa Resort</option>
+      <option>El Palacio</option>
+    </select>
+    <label>Check-in date</label>
+    <input id="checkin" type="date" required style="padding:14px">
+    <label>Check-out date</label>
+    <input id="checkout" type="date" required style="padding:14px">
+    <input id="guests" type="number" min="1" placeholder="Number of guests" required style="padding:14px">
+    <button type="submit" style="padding:15px;background:#d6b66b;color:#101817;border:0;font-weight:bold">BOOK NOW ON WHATSAPP</button>
+  </form>
+</section>
+
+<script>
+function sendBooking(e) {
+  e.preventDefault();
+  const hotel = document.getElementById('hotel').value;
+  const checkin = document.getElementById('checkin').value;
+  const checkout = document.getElementById('checkout').value;
+  const guests = document.getElementById('guests').value;
+  if (checkout <= checkin) {
+    alert('Check-out must be after check-in.');
+    return;
+  }
+  const message = `Hello Burundi Hotels! I would like to book:\nHotel: ${hotel}\nCheck-in: ${checkin}\nCheck-out: ${checkout}\nGuests: ${guests}`;
+  window.open('https://wa.me/254791413755?text=' + encodeURIComponent(message), '_blank');
+}
+</script>
+
 </body>
 </html>
